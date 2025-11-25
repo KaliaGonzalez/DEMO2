@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Input_Editor", "SteamVR_Input_Editor.csproj", "{90DA91D4-F7CF-4DC0-37C5-36CEA1B87821}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR", "SteamVR.csproj", "{EDFB7C34-49A2-9E0E-4C38-F7DD099AEF6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{06F70EDD-9252-E94D-BDA7-09D51E78A881}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Editor", "SteamVR_Editor.csproj", "{C0005511-4A96-D160-3B21-D9E5F6D80ED7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{4C2C330C-5E5D-13CB-9EF9-7936504BD271}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Actions", "SteamVR_Actions.csproj", "{41C14171-44FA-DB69-9A11-4F05E94ACC9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Windows_EditorHelper", "SteamVR_Windows_EditorHelper.csproj", "{6868723D-FC56-FCE8-F301-D9CB2B219A7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90DA91D4-F7CF-4DC0-37C5-36CEA1B87821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90DA91D4-F7CF-4DC0-37C5-36CEA1B87821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90DA91D4-F7CF-4DC0-37C5-36CEA1B87821}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90DA91D4-F7CF-4DC0-37C5-36CEA1B87821}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDFB7C34-49A2-9E0E-4C38-F7DD099AEF6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDFB7C34-49A2-9E0E-4C38-F7DD099AEF6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDFB7C34-49A2-9E0E-4C38-F7DD099AEF6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDFB7C34-49A2-9E0E-4C38-F7DD099AEF6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06F70EDD-9252-E94D-BDA7-09D51E78A881}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06F70EDD-9252-E94D-BDA7-09D51E78A881}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06F70EDD-9252-E94D-BDA7-09D51E78A881}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06F70EDD-9252-E94D-BDA7-09D51E78A881}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0005511-4A96-D160-3B21-D9E5F6D80ED7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0005511-4A96-D160-3B21-D9E5F6D80ED7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0005511-4A96-D160-3B21-D9E5F6D80ED7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0005511-4A96-D160-3B21-D9E5F6D80ED7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C2C330C-5E5D-13CB-9EF9-7936504BD271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C2C330C-5E5D-13CB-9EF9-7936504BD271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C2C330C-5E5D-13CB-9EF9-7936504BD271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C2C330C-5E5D-13CB-9EF9-7936504BD271}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41C14171-44FA-DB69-9A11-4F05E94ACC9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41C14171-44FA-DB69-9A11-4F05E94ACC9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41C14171-44FA-DB69-9A11-4F05E94ACC9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41C14171-44FA-DB69-9A11-4F05E94ACC9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6868723D-FC56-FCE8-F301-D9CB2B219A7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6868723D-FC56-FCE8-F301-D9CB2B219A7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6868723D-FC56-FCE8-F301-D9CB2B219A7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6868723D-FC56-FCE8-F301-D9CB2B219A7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
